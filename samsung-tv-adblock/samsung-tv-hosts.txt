@@ -1,0 +1,10 @@
+# Samsung Smart TV ad + tracking blocklist (hosts format, for Pi-hole / router hosts file)
+0.0.0.0 ads.samsung.com
+0.0.0.0 samsungads.com
+0.0.0.0 samsungadhub.com
+0.0.0.0 adgear.com
+0.0.0.0 adgrx.com
+0.0.0.0 samsung-com.112.2o7.net
+0.0.0.0 samsungacr.com
+0.0.0.0 acr.samsungcloudsolution.com
+0.0.0.0 log.samsungosp.com

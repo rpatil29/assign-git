@@ -1,0 +1,21 @@
+! Title: Samsung Smart TV ad + tracking blocklist
+! Description: Blocks Smart Hub / home-screen ads and ACR viewing-data tracking.
+!              Deliberately does NOT block samsungotn.net (firmware updates) or
+!              samsungcloudsolution.com/.net broadly (app store, Smart Hub).
+! Format: adblock-style - works in AdGuard DNS, NextDNS, AdGuard Home, Pi-hole v5.20+/v6
+! Target: Samsung Q6DAA 75" (Q60D, Tizen 2024)
+!
+! --- Ads ---
+||ads.samsung.com^
+||samsungads.com^
+||samsungadhub.com^
+||adgear.com^
+||adgrx.com^
+||samsung-com.112.2o7.net^
+!
+! --- ACR: Automatic Content Recognition (reports what you watch) ---
+||samsungacr.com^
+||acr.samsungcloudsolution.com^
+!
+! --- Telemetry ---
+||log.samsungosp.com^
